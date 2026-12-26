@@ -212,4 +212,4 @@ Step by step: `python -m src.generate_data` → `python -m src.pipeline` → `py
 The generated data (about 200 MB of CSV) is git-ignored and rebuilt deterministically from the seed.
 
 ---
-*Interview preparation for this project: [`reports/interview_questions.md`](reports/interview_questions.md).*
+
