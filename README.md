@@ -200,7 +200,7 @@ See §6. The most important: findings come from simulated data, and the promotio
 Requirements: Python 3.10+, PostgreSQL 14+ (tested on 16).
 
 ```bash
-git clone https://github.com/<your-username>/kenya-retail-intelligence.git
+git clone https://github.com/M-Linet/kenya-retail-intelligence.git
 cd kenya-retail-intelligence
 python -m venv .venv && .venv\Scripts\activate        # Windows  (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
